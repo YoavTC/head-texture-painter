@@ -3,6 +3,6 @@ description: Apply textures for player heads in survival
 author: Yoav TC
 
 data_pack:
-  pack_format: 121
+  pack_format: 129
   load:
     - src
